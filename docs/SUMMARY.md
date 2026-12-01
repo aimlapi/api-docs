@@ -67,6 +67,7 @@
     * [Nova Lite 1.0](api-references/text-models-llm/amazon/nova-lite-v1.md)
     * [Nova Micro 1.0](api-references/text-models-llm/amazon/nova-micro-v1.md)
     * [Nova Pro 1.0](api-references/text-models-llm/amazon/nova-pro-v1.md)
+    * [Ergo 1.0](api-references/text-models-llm/amazon/ergo-1.0.md)
   * [Anthracite](api-references/text-models-llm/anthracite/README.md)
     * [Magnum v4](api-references/text-models-llm/anthracite/magnum-v4.md)
   * [Anthropic](api-references/text-models-llm/anthropic/README.md)
