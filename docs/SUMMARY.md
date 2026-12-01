@@ -331,6 +331,7 @@
   * [StepFun](api-references/text-models-llm/stepfun/README.md)
     * [Step3.7 Flash](api-references/text-models-llm/stepfun/step3.7-flash.md)
     * [Step 5 Preview](api-references/text-models-llm/stepfun/step-5-preview.md)
+    * [Step 5](api-references/text-models-llm/stepfun/step-5.md)
   * [switchpoint](api-references/text-models-llm/switchpoint/README.md)
   * [Tencent](api-references/text-models-llm/tencent/README.md)
     * [Hy3](api-references/text-models-llm/tencent/hy3.md)
