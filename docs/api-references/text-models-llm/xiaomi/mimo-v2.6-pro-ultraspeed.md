@@ -74,7 +74,7 @@ response = requests.post(
         "Authorization": "Bearer <YOUR_AIMLAPI_KEY>",
         "Content-Type": "application/json",
     },
-    json={'model': 'xiaomi/mimo-v2.6-pro-ultraspeed', 'messages': ['<message>']},
+    json={'model': 'xiaomi/mimo-v2.6-pro-ultraspeed', 'messages': [{'role': 'user', 'content': 'Hello'}]},
 )
 
 print(response.json())
@@ -94,7 +94,10 @@ const response = await fetch('https://api.aimlapi.com/v1/chat/completions', {
   body: JSON.stringify({
   "model": "xiaomi/mimo-v2.6-pro-ultraspeed",
   "messages": [
-    "<message>"
+    {
+      "role": "user",
+      "content": "Hello"
+    }
   ]
 }),
 });

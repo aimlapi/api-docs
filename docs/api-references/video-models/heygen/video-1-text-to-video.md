@@ -144,10 +144,6 @@ while (true) {
   "video": {
     "url": "https://cdn.aimlapi.com/generations/hedgehog/1759866285599-0cdfb138-c03a-49d4-a601-4f6413e27b15.mp4"
   },
-  "error": {
-    "name": "<name>",
-    "message": "<message>"
-  },
   "meta": {
     "usage": {
       "credits_used": 120000,
