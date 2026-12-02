@@ -74,7 +74,7 @@ response = requests.post(
         "Authorization": "Bearer <YOUR_AIMLAPI_KEY>",
         "Content-Type": "application/json",
     },
-    json={'model': 'google/gemma-4-31b-it', 'messages': ['<message>']},
+    json={'model': 'google/gemma-4-31b-it', 'messages': [{'role': 'user', 'content': 'Hello'}]},
 )
 
 print(response.json())
@@ -94,7 +94,10 @@ const response = await fetch('https://api.aimlapi.com/v1/chat/completions', {
   body: JSON.stringify({
   "model": "google/gemma-4-31b-it",
   "messages": [
-    "<message>"
+    {
+      "role": "user",
+      "content": "Hello"
+    }
   ]
 }),
 });
