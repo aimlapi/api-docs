@@ -433,6 +433,7 @@
     * [Seedream 5.0 Lite Preview](api-references/image-models/bytedance/seedream-5.0-lite-preview.md)
     * [Seedream 5.0 Pro](api-references/image-models/bytedance/dola-seedream-5-0-pro.md)
     * [Seedream 5.0 Pro](api-references/image-models/bytedance/seedream-5-0-pro.md)
+    * [Seedream 5.5 Uncensored](api-references/image-models/bytedance/seedream-5.5-uncensored.md)
   * [Flux](api-references/image-models/flux/README.md)
     * [Flux Pro](api-references/image-models/flux/flux-pro.md)
     * [Flux Realism](api-references/image-models/flux/flux-realism.md)
