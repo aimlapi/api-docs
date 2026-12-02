@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: openai/gpt-image-1-mini. GPT Image 1 Mini is a compact image generation model offering faster and more affordable image creation."
 ---
 
