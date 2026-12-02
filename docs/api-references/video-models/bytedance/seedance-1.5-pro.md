@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: bytedance/seedance-1-5-pro. API reference for Seedance 1.5 Pro: request schema and code examples."
 ---
 
