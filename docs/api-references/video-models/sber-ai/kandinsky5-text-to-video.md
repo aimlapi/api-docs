@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: sber-ai/kandinsky5-t2v. Kandinsky5 text-to-video model generates high-quality videos from text prompts. $0.10 for 5s, $0.20 for 10s."
 ---
 
