@@ -328,6 +328,7 @@
   * [ScaleDown](api-references/text-models-llm/scaledown/README.md)
     * [Summarize](api-references/text-models-llm/scaledown/summarize.md)
     * [Extract](api-references/text-models-llm/scaledown/extract.md)
+    * [Toolcall](api-references/text-models-llm/scaledown/toolcall.md)
   * [Stealth](api-references/text-models-llm/stealth/README.md)
     * [Ox Alpha](api-references/text-models-llm/stealth/ox-alpha.md)
     * [Crouton Alpha](api-references/text-models-llm/stealth/crouton-alpha.md)
