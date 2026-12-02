@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: bytedance/dola-seed-2-0-lite. API reference for Dola Seed 2.0 Lite: request schema and code examples."
 ---
 
