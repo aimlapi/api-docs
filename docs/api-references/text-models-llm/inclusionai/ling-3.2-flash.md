@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Ling 3.2 Flash
 description: "Model id: inclusionai/ling-3.2-flash. API reference for Ling 3.0 Flash VL: request schema and code examples."
 ---
