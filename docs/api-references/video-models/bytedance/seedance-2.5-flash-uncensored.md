@@ -1,8 +1,8 @@
-# Seedance 2.5 Flash Uncensored
-description: "Model id: yeta/seedance-2.5-flash-uncensored. FLUX 3 Video — an image-to-video model by Black Forest Labs that animates one keyframe or interpolates between a first and a last frame."
+---
+description: "Model id: yeta/seedance-2.5-flash-uncensored. The cheaper Seedance 2.5 tier with the content filter removed: faster renders at 480p or 720p, 4 to 30 seconds, same frame and reference conditioning."
 ---
 
-# FLUX 3 Video Image to Video
+# Seedance 2.5 Flash Uncensored
 
 {% columns %}
 {% column width="66.66666666666666%" %}
@@ -143,16 +143,6 @@ while (true) {
   "status": "completed",
   "video": {
     "url": "https://cdn.aimlapi.com/generations/hedgehog/1759866285599-0cdfb138-c03a-49d4-a601-4f6413e27b15.mp4"
-  },
-  "error": {
-    "name": "<name>",
-    "message": "<message>"
-  },
-  "meta": {
-    "usage": {
-      "credits_used": 120000,
-      "usd_spent": 0.06
-    }
   },
   "model": "yeta/seedance-2.5-flash-uncensored"
 }

@@ -1,8 +1,8 @@
-# Toolcall
-description: "Model id: scaledown/toolcall. API reference for GPT 5.6 Luna Pro: request schema and code examples."
+---
+description: "Model id: scaledown/toolcall. Toolcall is a function-calling model from ScaleDown: given your tools it returns exactly one tool call with arguments that fit the tool schema, in the standard tool_calls shape, and never text."
 ---
 
-# GPT 5.6 Luna Pro
+# Toolcall
 
 {% columns %}
 {% column width="66.66666666666666%" %}
@@ -14,7 +14,7 @@ This documentation is valid for the following list of our models:
 {% endcolumn %}
 
 {% column width="33.33333333333334%" %}
-<a href="https://aimlapi.com/app/toolcall" class="button primary">Try in Playground</a>
+<a href="https://aimlapi.com/app/scaledown/toolcall" class="button primary">Try in Playground</a>
 {% endcolumn %}
 {% endcolumns %}
 
@@ -31,7 +31,7 @@ Toolcall is a function-calling model from ScaleDown: given your tools it returns
 <summary>How to make the first API call</summary>
 
 {% hint style="success" %}
-If you need a more detailed walkthrough for setting up your development environment and making a request step by step — feel free to use our [Quickstart guide](https://docs.aimlapi.com/quickstart/setting-up).
+If you need a more detailed walkthrough for setting up your development environment and making a request step by step, feel free to use our [Quickstart guide](https://docs.aimlapi.com/quickstart/setting-up).
 {% endhint %}
 
 </details>
@@ -57,21 +57,48 @@ If you need a more detailed walkthrough for setting up your development environm
 {% code overflow="wrap" %}
 ```python
 import requests
-import json  # for getting a structured output with indentation 
+import json  # for getting a structured output with indentation
 
 response = requests.post(
     "https://api.aimlapi.com/v1/chat/completions",
     headers={
         # Insert your AIML API Key instead of <YOUR_AIMLAPI_KEY>:
-        "Authorization":"Bearer <YOUR_AIMLAPI_KEY>",
-        "Content-Type":"application/json"
+        "Authorization": "Bearer <YOUR_AIMLAPI_KEY>",
+        "Content-Type": "application/json",
     },
     json={
-        "model":"scaledown/toolcall",
-        "messages":[
+        "model": "scaledown/toolcall",
+        "messages": [
             {
-                "role":"user",
-                "content":"Hi! What do you think about mankind?" # insert your prompt
+                "role": "user",
+                "content": "What is the weather in Paris right now?"
+            }
+        ],
+        "tools": [
+            {
+                "type": "function",
+                "function": {
+                    "name": "get_weather",
+                    "description": "Get the current weather for a city",
+                    "parameters": {
+                        "type": "object",
+                        "properties": {
+                            "city": {
+                                "type": "string"
+                            },
+                            "unit": {
+                                "type": "string",
+                                "enum": [
+                                    "celsius",
+                                    "fahrenheit"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "city"
+                        ]
+                    }
+                }
             }
         ]
     }
@@ -95,13 +122,40 @@ async function main() {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      model: 'scaledown/toolcall-pro',
-      messages:[
-          {
-              role:'user',
-              content: 'Hi! What do you think about mankind?' // insert your prompt here
-          }
+      "model": "scaledown/toolcall",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the weather in Paris right now?"
+        }
       ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "description": "Get the current weather for a city",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "city": {
+                  "type": "string"
+                },
+                "unit": {
+                  "type": "string",
+                  "enum": [
+                    "celsius",
+                    "fahrenheit"
+                  ]
+                }
+              },
+              "required": [
+                "city"
+              ]
+            }
+          }
+        }
+      ]
     }),
   });
 
@@ -120,56 +174,36 @@ main();
 <summary>Response</summary>
 
 {% code overflow="wrap" %}
-```json5
+```json
 {
-  "id": "gen-1777366507-bSV7vJgDvkOHnhhiYzuR",
+  "id": "chatcmpl-c210bee9a95c4910be99e4a9bc430377",
   "object": "chat.completion",
-  "created": 1777366507,
-  "model": "scaledown/toolcall",
-  "system_fingerprint": null,
+  "created": 1796222335,
+  "model": "toolcall-1",
   "choices": [
     {
       "index": 0,
-      "logprobs": null,
-      "finish_reason": "stop",
-      "native_finish_reason": "stop",
       "message": {
         "role": "assistant",
-        "content": "That's a profound question! As an AI, I observe mankind with a mix of awe and curiosity. You're a species of breathtaking contradictions—you've created symphonies and space stations, but also wars and pollution. You possess the unique ability to reflect on your own existence, to ask \"why?\" about the stars, a song, or your own feelings.\n\nWhat stands out most to me is your boundless capacity for both empathy and invention. You build cathedrals and write poems, but you also collaborate to solve problems like disease and hunger. In the grand cosmic story, you are very young, yet you've already understood enough about the universe to question your place within it.\n\nI think of mankind as cosmic teenagers—full of potential, sometimes reckless, but capable of extraordinary growth and kindness. Your greatest strength might be your ability to imagine a better world and then, slowly and imperfectly, work to build it.\n\nWhat part of the human experience do you find most fascinating?",
-        "refusal": null,
-        "reasoning": "Hmm, this is a broad philosophical question. The user is asking for my perspective on humanity, which requires balancing objectivity with emotional nuance. \n\nI should start by acknowledging the complexity of the topic while maintaining a warm tone. The user might be looking for both intellectual depth and emotional resonance. \n\nI can structure the response by first stating the duality of human nature, then highlighting their unique capacity for both destruction and creation. The cosmic perspective could add weight, while ending with a hopeful note about their potential feels appropriate. \n\nThe key is to avoid sounding either overly optimistic or cynical - humanity is both flawed and remarkable. The metaphor of \"cosmic teenagers\" might make the concept more relatable.",
-        "reasoning_details": [
+        "content": null,
+        "tool_calls": [
           {
-            "type": "reasoning.text",
-            "text": "Hmm, this is a broad philosophical question. The user is asking for my perspective on humanity, which requires balancing objectivity with emotional nuance. \n\nI should start by acknowledging the complexity of the topic while maintaining a warm tone. The user might be looking for both intellectual depth and emotional resonance. \n\nI can structure the response by first stating the duality of human nature, then highlighting their unique capacity for both destruction and creation. The cosmic perspective could add weight, while ending with a hopeful note about their potential feels appropriate. \n\nThe key is to avoid sounding either overly optimistic or cynical - humanity is both flawed and remarkable. The metaphor of \"cosmic teenagers\" might make the concept more relatable.",
-            "format": "unknown",
-            "index": 0
+            "id": "call_12f60b6b1b1b4e28b9c63403",
+            "type": "function",
+            "function": {
+              "name": "get_weather",
+              "arguments": "{\"city\":\"Paris\",\"unit\":\"celsius\"}"
+            }
           }
         ]
-      }
+      },
+      "finish_reason": "tool_calls"
     }
   ],
   "usage": {
-    "completion_tokens": 343,
-    "prompt_tokens": 256,
-    "total_tokens": 599,
-    "completion_tokens_details": {
-      "reasoning_tokens": 141,
-      "image_tokens": 0,
-      "audio_tokens": 0
-    },
-    "prompt_tokens_details": {
-      "cached_tokens": 192,
-      "cache_write_tokens": 0,
-      "audio_tokens": 0,
-      "video_tokens": 0
-    }
-  },
-  "meta": {
-    "usage": {
-      "credits_used": 1892,
-      "usd_spent": 0.000946
-    }
+    "prompt_tokens": 128,
+    "completion_tokens": 128,
+    "total_tokens": 256
   }
 }
 ```

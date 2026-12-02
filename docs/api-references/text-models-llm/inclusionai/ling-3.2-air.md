@@ -1,8 +1,8 @@
-# Ling 3.2 Air
-description: "Model id: inclusionai/ling-3.2-air. API reference for Ling 3.0 Flash VL: request schema and code examples."
+---
+description: "Model id: inclusionai/ling-3.2-air. Ling 3.2 Air is inclusionAI's open-weight multimodal model, a hybrid-linear Mixture-of-Experts built for reasoning, workflow automation and document understanding."
 ---
 
-# Ling 3.0 Flash VL
+# Ling 3.2 Air
 
 {% columns %}
 {% column width="66.66666666666666%" %}
@@ -82,7 +82,7 @@ response = requests.post(
         "Authorization": "Bearer <YOUR_AIMLAPI_KEY>",
         "Content-Type": "application/json",
     },
-    json={'model': 'inclusionai/ling-3.2-air', 'messages': ['<message>']},
+    json={'model': 'inclusionai/ling-3.2-air', 'messages': [{'role': 'user', 'content': 'Hello'}]},
 )
 
 print(response.json())
@@ -102,7 +102,10 @@ const response = await fetch('https://api.aimlapi.com/v1/chat/completions', {
   body: JSON.stringify({
   "model": "inclusionai/ling-3.2-air",
   "messages": [
-    "<message>"
+    {
+      "role": "user",
+      "content": "Hello"
+    }
   ]
 }),
 });
@@ -145,12 +148,6 @@ console.log(await response.json());
     "total_tokens": 1051,
     "completion_tokens_details": null,
     "prompt_tokens_details": null
-  },
-  "meta": {
-    "usage": {
-      "credits_used": 120000,
-      "usd_spent": 0.06
-    }
   }
 }
 ```

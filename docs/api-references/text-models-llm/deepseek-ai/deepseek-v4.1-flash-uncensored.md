@@ -1,8 +1,8 @@
-# Deepseek V4.1 Flash Uncensored
-description: "Model id: yeta/deepseek-v4.1-flash-uncensored. DeepSeek V4 Flash Vision Exp is an experimental vision-enabled build of DeepSeek V4 Flash."
+---
+description: "Model id: yeta/deepseek-v4.1-flash-uncensored. DeepSeek V4.1 Flash with its refusal behavior removed: the same 1M-token context, thinking mode and speed, served on Yeta Labs GPUs."
 ---
 
-# Deepseek V4 Flash Vision Exp
+# DeepSeek V4.1 Flash Uncensored
 
 {% columns %}
 {% column width="66.66666666666666%" %}
@@ -82,7 +82,7 @@ response = requests.post(
         "Authorization": "Bearer <YOUR_AIMLAPI_KEY>",
         "Content-Type": "application/json",
     },
-    json={'model': 'yeta/deepseek-v4.1-flash-uncensored', 'messages': ['<message>']},
+    json={'model': 'yeta/deepseek-v4.1-flash-uncensored', 'messages': [{'role': 'user', 'content': 'Hello'}]},
 )
 
 print(response.json())
@@ -102,7 +102,10 @@ const response = await fetch('https://api.aimlapi.com/v1/chat/completions', {
   body: JSON.stringify({
   "model": "yeta/deepseek-v4.1-flash-uncensored",
   "messages": [
-    "<message>"
+    {
+      "role": "user",
+      "content": "Hello"
+    }
   ]
 }),
 });
@@ -145,12 +148,6 @@ console.log(await response.json());
     "total_tokens": 1051,
     "completion_tokens_details": null,
     "prompt_tokens_details": null
-  },
-  "meta": {
-    "usage": {
-      "credits_used": 120000,
-      "usd_spent": 0.06
-    }
   }
 }
 ```

@@ -1,8 +1,8 @@
-# Lingsante 3.1 Air Vl
-description: "Model id: inclusionai/lingsante-3.1-air-vl. API reference for Ling 3.0 Flash VL: request schema and code examples."
+---
+description: "Model id: inclusionai/lingsante-3.1-air-vl. LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE."
 ---
 
-# Ling 3.0 Flash VL
+# LingSante 3.1 Air VL
 
 {% columns %}
 {% column width="66.66666666666666%" %}
@@ -82,7 +82,7 @@ response = requests.post(
         "Authorization": "Bearer <YOUR_AIMLAPI_KEY>",
         "Content-Type": "application/json",
     },
-    json={'model': 'inclusionai/lingsante-3.1-air-vl', 'messages': ['<message>']},
+    json={'model': 'inclusionai/lingsante-3.1-air-vl', 'messages': [{'role': 'user', 'content': 'Hello'}]},
 )
 
 print(response.json())
@@ -102,7 +102,10 @@ const response = await fetch('https://api.aimlapi.com/v1/chat/completions', {
   body: JSON.stringify({
   "model": "inclusionai/lingsante-3.1-air-vl",
   "messages": [
-    "<message>"
+    {
+      "role": "user",
+      "content": "Hello"
+    }
   ]
 }),
 });
@@ -145,12 +148,6 @@ console.log(await response.json());
     "total_tokens": 1051,
     "completion_tokens_details": null,
     "prompt_tokens_details": null
-  },
-  "meta": {
-    "usage": {
-      "credits_used": 120000,
-      "usd_spent": 0.06
-    }
   }
 }
 ```

@@ -1,8 +1,8 @@
-# Ergo 1.0
-description: "Model id: amazon/ergo-1.0. Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-experts)."
+---
+description: "Model id: amazon/ergo-1.0. Ergo 1.0 is Amazon's open-weight agentic reasoning model for enterprise agent and software development work: a Mixture-of-Experts transformer with 1.1T total and 55B active parameters."
 ---
 
-# Moondream 3 Preview
+# Ergo 1.0
 
 {% columns %}
 {% column width="66.66666666666666%" %}
@@ -168,12 +168,6 @@ main();
       "cache_write_tokens": 0,
       "audio_tokens": 0,
       "video_tokens": 0
-    }
-  },
-  "meta": {
-    "usage": {
-      "credits_used": 11,
-      "usd_spent": 5.5e-06
     }
   }
 }
