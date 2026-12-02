@@ -327,6 +327,7 @@
     * [Fugu Ultra V2](api-references/text-models-llm/sakana-ai/fugu-ultra-v2.md)
   * [ScaleDown](api-references/text-models-llm/scaledown/README.md)
     * [Summarize](api-references/text-models-llm/scaledown/summarize.md)
+    * [Extract](api-references/text-models-llm/scaledown/extract.md)
   * [Stealth](api-references/text-models-llm/stealth/README.md)
     * [Ox Alpha](api-references/text-models-llm/stealth/ox-alpha.md)
     * [Crouton Alpha](api-references/text-models-llm/stealth/crouton-alpha.md)
