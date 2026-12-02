@@ -1,8 +1,8 @@
-# Step 5
-description: "Model id: stepfun/step-5. Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters)."
+---
+description: "Model id: stepfun/step-5. Step 5 is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters)."
 ---
 
-# Step 5 Preview
+# Step 5
 
 {% columns %}
 {% column width="66.66666666666666%" %}
@@ -82,7 +82,7 @@ response = requests.post(
         "Authorization": "Bearer <YOUR_AIMLAPI_KEY>",
         "Content-Type": "application/json",
     },
-    json={'model': 'stepfun/step-5', 'messages': ['<message>']},
+    json={'model': 'stepfun/step-5', 'messages': [{'role': 'user', 'content': 'Hello'}]},
 )
 
 print(response.json())
@@ -102,7 +102,10 @@ const response = await fetch('https://api.aimlapi.com/v1/chat/completions', {
   body: JSON.stringify({
   "model": "stepfun/step-5",
   "messages": [
-    "<message>"
+    {
+      "role": "user",
+      "content": "Hello"
+    }
   ]
 }),
 });
@@ -145,12 +148,6 @@ console.log(await response.json());
     "total_tokens": 1051,
     "completion_tokens_details": null,
     "prompt_tokens_details": null
-  },
-  "meta": {
-    "usage": {
-      "credits_used": 120000,
-      "usd_spent": 0.06
-    }
   }
 }
 ```

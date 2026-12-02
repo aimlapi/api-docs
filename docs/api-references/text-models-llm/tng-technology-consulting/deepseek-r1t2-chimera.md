@@ -1,8 +1,8 @@
-# Deepseek R1T2 Chimera
-description: "Model id: tngtech/deepseek-r1t2-chimera. API reference for Ling 3.0 Flash VL: request schema and code examples."
+---
+description: "Model id: tngtech/deepseek-r1t2-chimera. DeepSeek-TNG R1T2 Chimera is the second-generation Chimera model from TNG Tech: a 671B-parameter mixture-of-experts model assembled from DeepSeek R1-0528, R1 and V3-0324 checkpoints with an Assembly-of-Experts merge."
 ---
 
-# Ling 3.0 Flash VL
+# DeepSeek R1T2 Chimera
 
 {% columns %}
 {% column width="66.66666666666666%" %}
@@ -74,7 +74,7 @@ response = requests.post(
         "Authorization": "Bearer <YOUR_AIMLAPI_KEY>",
         "Content-Type": "application/json",
     },
-    json={'model': 'tngtech/deepseek-r1t2-chimera', 'messages': ['<message>']},
+    json={'model': 'tngtech/deepseek-r1t2-chimera', 'messages': [{'role': 'user', 'content': 'Hello'}]},
 )
 
 print(response.json())
@@ -94,7 +94,10 @@ const response = await fetch('https://api.aimlapi.com/v1/chat/completions', {
   body: JSON.stringify({
   "model": "tngtech/deepseek-r1t2-chimera",
   "messages": [
-    "<message>"
+    {
+      "role": "user",
+      "content": "Hello"
+    }
   ]
 }),
 });
@@ -137,12 +140,6 @@ console.log(await response.json());
     "total_tokens": 1051,
     "completion_tokens_details": null,
     "prompt_tokens_details": null
-  },
-  "meta": {
-    "usage": {
-      "credits_used": 120000,
-      "usd_spent": 0.06
-    }
   }
 }
 ```

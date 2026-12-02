@@ -1,8 +1,8 @@
-# Mimo V2.6 Flash Mopd
-description: "Model id: xiaomi/mimo-v2.6-flash-mopd. API reference for Ling 3.0 Flash VL: request schema and code examples."
+---
+description: "Model id: xiaomi/mimo-v2.6-flash-mopd. MiMo-V2.6-Flash-MOPD, an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total parameters and 15B activated per token."
 ---
 
-# Ling 3.0 Flash VL
+# MiMo V2.6 Flash MOPD
 
 {% columns %}
 {% column width="66.66666666666666%" %}
@@ -20,7 +20,7 @@ This documentation is valid for the following list of our models:
 
 ## Model Overview
 
-MiMo-V2.6-Flash-MOPD — an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total parameters and 15B activated per token. It accepts text, image, video, and audio input, answers in text, and has a 1M token context window.
+MiMo-V2.6-Flash-MOPD, an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total parameters and 15B activated per token. It accepts text, image, video, and audio input, answers in text, and has a 1M token context window.
 
 {% hint style="success" %}
 [Create AI/ML API Key](https://aimlapi.com/app/keys)
@@ -82,7 +82,7 @@ response = requests.post(
         "Authorization": "Bearer <YOUR_AIMLAPI_KEY>",
         "Content-Type": "application/json",
     },
-    json={'model': 'xiaomi/mimo-v2.6-flash-mopd', 'messages': ['<message>']},
+    json={'model': 'xiaomi/mimo-v2.6-flash-mopd', 'messages': [{'role': 'user', 'content': 'Hello'}]},
 )
 
 print(response.json())
@@ -102,7 +102,10 @@ const response = await fetch('https://api.aimlapi.com/v1/chat/completions', {
   body: JSON.stringify({
   "model": "xiaomi/mimo-v2.6-flash-mopd",
   "messages": [
-    "<message>"
+    {
+      "role": "user",
+      "content": "Hello"
+    }
   ]
 }),
 });
@@ -145,12 +148,6 @@ console.log(await response.json());
     "total_tokens": 1051,
     "completion_tokens_details": null,
     "prompt_tokens_details": null
-  },
-  "meta": {
-    "usage": {
-      "credits_used": 120000,
-      "usd_spent": 0.06
-    }
   }
 }
 ```

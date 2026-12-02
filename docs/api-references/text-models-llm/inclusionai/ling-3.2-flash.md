@@ -1,13 +1,10 @@
 ---
 hidden: true
 noIndex: true
+description: "Model id: inclusionai/ling-3.2-flash. Ling 3.2 Flash is inclusionAI's hybrid reasoning model. It takes text and up to 200 images per request over a 1M-token context window and answers in text."
 ---
 
 # Ling 3.2 Flash
-description: "Model id: inclusionai/ling-3.2-flash. API reference for Ling 3.0 Flash VL: request schema and code examples."
----
-
-# Ling 3.0 Flash VL
 
 {% columns %}
 {% column width="66.66666666666666%" %}
@@ -87,7 +84,7 @@ response = requests.post(
         "Authorization": "Bearer <YOUR_AIMLAPI_KEY>",
         "Content-Type": "application/json",
     },
-    json={'model': 'inclusionai/ling-3.2-flash', 'messages': ['<message>']},
+    json={'model': 'inclusionai/ling-3.2-flash', 'messages': [{'role': 'user', 'content': 'Hello'}]},
 )
 
 print(response.json())
@@ -107,7 +104,10 @@ const response = await fetch('https://api.aimlapi.com/v1/chat/completions', {
   body: JSON.stringify({
   "model": "inclusionai/ling-3.2-flash",
   "messages": [
-    "<message>"
+    {
+      "role": "user",
+      "content": "Hello"
+    }
   ]
 }),
 });
@@ -150,12 +150,6 @@ console.log(await response.json());
     "total_tokens": 1051,
     "completion_tokens_details": null,
     "prompt_tokens_details": null
-  },
-  "meta": {
-    "usage": {
-      "credits_used": 120000,
-      "usd_spent": 0.06
-    }
   }
 }
 ```
