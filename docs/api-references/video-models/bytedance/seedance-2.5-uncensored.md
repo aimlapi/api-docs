@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: yeta/seedance-2.5-uncensored. ByteDance Seedance 2.5 video generation with the content filter removed: first and last frame, reference images and videos, 4 to 30 seconds at up to 4K."
 ---
 
