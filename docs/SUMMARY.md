@@ -353,6 +353,7 @@
     * [Inkling](api-references/text-models-llm/thinking-machines/inkling.md)
     * [Inkling Small](api-references/text-models-llm/thinking-machines/inkling-small.md)
     * [Inkling 2 Small](api-references/text-models-llm/thinking-machines/inkling-2-small.md)
+    * [Inkling 2 Mini Uncensored](api-references/text-models-llm/thinking-machines/inkling-2-mini-uncensored.md)
   * [TNG Technology Consulting](api-references/text-models-llm/tng-technology-consulting/README.md)
     * [DeepSeek R1T2 Chimera](api-references/text-models-llm/tng-technology-consulting/deepseek-r1t2-chimera.md)
   * [Unbiased](api-references/text-models-llm/unbiased/README.md)
