@@ -210,6 +210,8 @@
     * [M3](api-references/text-models-llm/minimax/m3.md)
     * [Minimax M3.1 Flash](api-references/text-models-llm/minimax/minimax-m3.1-flash.md)
   * [Minimax AI](api-references/text-models-llm/minimax-ai.md)
+  * [Minimax AI](api-references/text-models-llm/minimax-ai/README.md)
+    * [MiniMax M4](api-references/text-models-llm/minimax-ai/minimax-m4.md)
   * [Mistral AI](api-references/text-models-llm/mistral-ai/README.md)
     * [Mistral Nemo](api-references/text-models-llm/mistral-ai/mistral-nemo.md)
     * [Codestral 2508](api-references/text-models-llm/mistral-ai/codestral-2508.md)
