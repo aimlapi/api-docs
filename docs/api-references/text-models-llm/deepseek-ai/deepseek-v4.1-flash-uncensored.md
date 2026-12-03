@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: yeta/deepseek-v4.1-flash-uncensored. DeepSeek V4.1 Flash with its refusal behavior removed: the same 1M-token context, thinking mode and speed, served on Yeta Labs GPUs."
 ---
 
