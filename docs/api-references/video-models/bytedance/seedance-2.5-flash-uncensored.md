@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: yeta/seedance-2.5-flash-uncensored. The cheaper Seedance 2.5 tier with the content filter removed: faster renders at 480p or 720p, 4 to 30 seconds, same frame and reference conditioning."
 ---
 
