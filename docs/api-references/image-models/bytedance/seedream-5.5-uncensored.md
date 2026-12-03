@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Seedream 5.5 Uncensored
 
 {% columns %}
