@@ -4,7 +4,7 @@
 
 Atomic Agent is an open-source, local-first AI agent that runs on your computer. It plans multi-step tasks and executes them with real tools: shell, files, browser automation, skills, and MCP servers. All agent state, memory, and configuration live on your machine in `~/.atomic-agent`.
 
-Atomic Agent can run open models fully locally through a built-in llama.cpp backend, or connect to cloud models. AI/ML API is a **native built-in provider**: one API key gives the agent access to 500+ models, including GPT, Claude, Gemini, Qwen, and Grok families, with no endpoint configuration.
+Atomic Agent can run open models fully locally through a built-in llama.cpp backend, or connect to cloud models. AI/ML API is a **native built-in provider**: one API key gives the agent access to 1500+ models, including GPT, Claude, Gemini, Qwen, and Grok families, with no endpoint configuration.
 
 Atomic Agent is MIT-licensed and available for macOS, Linux, and Windows.
 
@@ -66,7 +66,7 @@ Then type:
 {% step %}
 ### Step 3 — Connect AI/ML API
 
-Select **AI/ML API (aimlapi.com — 500+ models, OpenAI-compatible)** from the provider list and paste your API key when prompted.
+Select **AI/ML API (aimlapi.com — 1500+ models, OpenAI-compatible)** from the provider list and paste your API key when prompted.
 
 The wizard stores the key as `AIMLAPI_API_KEY` in `~/.atomic-agent/.env` and writes the provider entry to `~/.atomic-agent/config.json`. The base URL is built into the provider, so there is nothing else to configure.
 {% endstep %}

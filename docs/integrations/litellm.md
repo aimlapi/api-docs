@@ -29,7 +29,7 @@ pip install litellm
 
 ## Making API Calls <a href="#usage" id="usage"></a>
 
-You can choose from LLama, Qwen, Flux, and 500+ other models on the [AI/ML API official website](https://aimlapi.com/models).
+You can choose from LLama, Qwen, Flux, and 1500+ other models on the [AI/ML API official website](https://aimlapi.com/models).
 
 ### Chat completion
 
