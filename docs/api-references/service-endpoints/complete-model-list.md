@@ -9,7 +9,7 @@ description: "GET /v1/models, no key needed: every model you can call now, with 
 `GET /v1/models` returns the live model catalogue — the machine-readable source for which models exist, what they are called, what they can do, and what they cost. Use it instead of scraping the model pages.\
 No API key is required for this request. You can also simply open [this list](https://api.aimlapi.com/v1/models) in any web browser.
 
-As of early 2026 the catalogue holds more than 400 models. By default each entry carries only its identity — pricing, modalities and capabilities are opt-in, so the default response stays small.
+The catalogue holds 1500+ models. By default each entry carries only its identity — pricing, modalities and capabilities are opt-in, so the default response stays small.
 
 {% hint style="info" %}
 `https://api.aimlapi.com/models` and `https://api.aimlapi.com/api/v1/models` serve exactly the same data. `/v1/models` is the canonical path and the one to use in new integrations — an OpenAI-compatible client configured with a base URL of `https://api.aimlapi.com/v1` reaches it by appending `/models`.

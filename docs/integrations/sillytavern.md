@@ -1,6 +1,6 @@
 ---
 description: >-
-  Connect 200+ top-tier models — Claude 3.5, GPT-4o, Gemini 1.5, LLaMA 3,
+  Connect 1500+ top-tier models — Claude 3.5, GPT-4o, Gemini 1.5, LLaMA 3,
   Mistral and others — directly to SillyTavern using AI/ML API, an
   OpenAI-compatible provider.
 ---
@@ -133,7 +133,7 @@ If all is set up, you’ll see the assistant reply like this:
 
 ### 🎉 Step 7. Done – You’re All Set!
 
-You’re now connected to AI/ML API and can start chatting with any of 200+ models.
+You’re now connected to AI/ML API and can start chatting with any of 1500+ models.
 
 {% hint style="success" %}
 Tip: Try Claude 3.5, GPT-4o, Gemini 1.5 or explore more in [Model Playground](https://aimlapi.com/app?utm_source=sillytavern\&utm_medium=github\&utm_campaign=integration)

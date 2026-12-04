@@ -122,7 +122,7 @@ Every call is billed to your AIML API account, just like the REST API.
 
 ### Example requests
 
-Once connected, you talk to AIML API in plain language from your client. Because AIML API is an aggregator of **1000+ models**, you can do things no single-provider MCP can.
+Once connected, you talk to AIML API in plain language from your client. Because AIML API is an aggregator of **1500+ models**, you can do things no single-provider MCP can.
 
 **Pick the right model for the job** _(unique to an aggregator)_
 
