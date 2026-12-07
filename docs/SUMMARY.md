@@ -532,6 +532,7 @@
     * [Wan 2.7 (Image-to-Video)](api-references/video-models/alibaba-cloud/wan-2.7-image-to-video.md)
     * [Wan 2.7 (Reference-to-Video)](api-references/video-models/alibaba-cloud/wan-2.7-reference-to-video.md)
     * [Wan 3.0 Video](api-references/video-models/alibaba-cloud/wan-3-0-video.md)
+    * [Happy Wan](api-references/video-models/alibaba-cloud/happy-wan.md)
   * [Beeble](api-references/video-models/beeble/README.md)
     * [Switchx Video To Video](api-references/video-models/beeble/switchx-video-to-video.md)
   * [Black Forest Labs](api-references/video-models/black-forest-labs/README.md)
