@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: xiaomi/mimo-v2.6-flash-mopd. MiMo-V2.6-Flash-MOPD, an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total parameters and 15B activated per token."
 ---
 
