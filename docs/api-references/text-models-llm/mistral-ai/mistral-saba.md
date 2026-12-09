@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: mistralai/mistral-saba. API reference for Saba: request schema and code examples."
 ---
 
