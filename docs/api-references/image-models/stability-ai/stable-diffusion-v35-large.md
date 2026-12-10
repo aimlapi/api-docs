@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: stable-diffusion-v35-large. Stable Diffusion 3.5 Large enhances image generation with advanced architecture and diverse outputs."
 ---
 
