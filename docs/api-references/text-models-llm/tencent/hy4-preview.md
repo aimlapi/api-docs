@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: tencent/hy4-preview. Hy4 preview is a mixture-of-experts model from Tencent with 49B active parameters out of 770B total, built for coding agents, complex tool-use workflows and productivity tasks."
 ---
 
