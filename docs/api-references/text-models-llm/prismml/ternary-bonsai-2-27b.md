@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: prism-ml/ternary-bonsai-2-27b. Ternary Bonsai 2 27B is a 27B-parameter reasoning model from PrismML derived from Qwen3-27B."
 ---
 
