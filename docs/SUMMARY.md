@@ -133,6 +133,7 @@
     * [DeepSeek V4.1 Flash](api-references/text-models-llm/deepseek-ai/deepseek-flash.md)
     * [DeepSeek V4.1 Flash Uncensored](api-references/text-models-llm/deepseek-ai/deepseek-v4.1-flash-uncensored.md)
     * [DeepSeek V4.1 Flash 1214 Uncensored](api-references/text-models-llm/deepseek-ai/deepseek-v4.1-flash-1214-uncensored.md)
+    * [DeepSeek V4.1 Flash 1214](api-references/text-models-llm/deepseek-ai/deepseek-v4.1-flash-1214.md)
   * [Elorian](api-references/text-models-llm/elorian/README.md)
     * [Glimpse](api-references/text-models-llm/elorian/glimpse.md)
   * [Fireworks](api-references/text-models-llm/fireworks/README.md)
