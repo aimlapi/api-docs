@@ -246,6 +246,7 @@
     * [Kimi K3](api-references/text-models-llm/moonshot/kimi-k3.md)
     * [Kimi K3.1 Pro](api-references/text-models-llm/moonshot/kimi-k3.1-pro.md)
     * [Kimi K3.1 Pro Highspeed](api-references/text-models-llm/moonshot/kimi-k3.1-pro-highspeed.md)
+    * [Kimi K3.1 Pro Uncensored](api-references/text-models-llm/moonshot/kimi-k3.1-pro-uncensored.md)
   * [Morph](api-references/text-models-llm/morph/README.md)
     * [V3 Fast](api-references/text-models-llm/morph/morph-v3-fast.md)
     * [V3 Large](api-references/text-models-llm/morph/morph-v3-large.md)
