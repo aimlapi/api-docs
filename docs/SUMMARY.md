@@ -683,6 +683,7 @@
     * [Eleven Music v2.5](api-references/music-models/elevenlabs/eleven_music_v2_5.md)
   * [Google](api-references/music-models/google/README.md)
     * [Lyria 2](api-references/music-models/google/lyria-2.md)
+    * [Lyria 4](api-references/music-models/google/lyria-4.md)
   * [MiniMax](api-references/music-models/minimax/README.md)
     * [Minimax Music](api-references/music-models/minimax/minimax-music-\[legacy].md)
     * [Music 1.5](api-references/music-models/minimax/music-1.5.md)
