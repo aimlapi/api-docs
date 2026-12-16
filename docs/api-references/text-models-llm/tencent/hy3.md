@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: tencent/hy3. API reference for Hy3: request schema and code examples."
 ---
 
