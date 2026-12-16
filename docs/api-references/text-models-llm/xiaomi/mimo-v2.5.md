@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: xiaomi/mimo-v2.5. MiMo-V2.5 — a native omnimodal model by Xiaomi for text, image, audio, and video understanding."
 ---
 
