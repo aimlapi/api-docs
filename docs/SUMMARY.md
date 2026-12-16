@@ -63,6 +63,7 @@
     * [Qwen4 Max](api-references/text-models-llm/alibaba-cloud/qwen4-max.md)
     * [Qwen4 35B A3B](api-references/text-models-llm/alibaba-cloud/qwen4-35b-a3b.md)
     * [Qwen3.8 Flash Next](api-references/text-models-llm/alibaba-cloud/qwen3.8-flash-next.md)
+    * [Qwen 3.6 Plus Uncensored](api-references/text-models-llm/alibaba-cloud/qwen-3.6-plus-uncensored.md)
   * [AllenAI](api-references/text-models-llm/allenai/README.md)
   * [Amazon](api-references/text-models-llm/amazon/README.md)
     * [Nova 2 Lite](api-references/text-models-llm/amazon/nova-2-lite-v1.md)
