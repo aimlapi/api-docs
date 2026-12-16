@@ -113,6 +113,8 @@
   * [ByteDance Seed](api-references/text-models-llm/bytedance-seed/README.md)
     * [Seed 2.0 Lite](api-references/text-models-llm/bytedance-seed/seed-2.0-lite.md)
     * [Seed 2.0 Mini](api-references/text-models-llm/bytedance-seed/seed-2.0-mini.md)
+  * [Cognitive Computations](api-references/text-models-llm/cognitive-computations/README.md)
+    * [Foxglove](api-references/text-models-llm/cognitive-computations/foxglove.md)
   * [Cohere](api-references/text-models-llm/cohere/README.md)
     * [Command-a](api-references/text-models-llm/cohere/command-a.md)
     * [Command R 08 2024 08.2024](api-references/text-models-llm/cohere/command-r-08-2024.md)
