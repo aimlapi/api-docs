@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: minimax/m2-her. API reference for MiniMax M2-her: request schema and code examples."
 ---
 
