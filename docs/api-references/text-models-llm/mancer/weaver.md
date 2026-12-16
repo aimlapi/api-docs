@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: mancer/weaver. API reference for Weaver (alpha): request schema and code examples."
 ---
 
