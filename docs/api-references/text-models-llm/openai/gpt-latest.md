@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: openai/gpt-latest. API reference for Gpt Latest: request schema and code examples."
 ---
 
