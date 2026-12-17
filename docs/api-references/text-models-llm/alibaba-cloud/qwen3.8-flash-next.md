@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: alibaba/qwen3.8-flash-next. Qwen3.8 Flash Next is the open-weight multimodal reasoning model from Qwen that the hosted Qwen3.8 Flash is built on. It accepts text and image inputs and produces text, with thinking enabled by…"
 ---
 
