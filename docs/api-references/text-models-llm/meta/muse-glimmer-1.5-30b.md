@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: meta/muse-glimmer-1.5-30b. Muse Glimmer 1.5 is Meta's open-weight 30B model for coding and agent work. It reasons before it answers, with four effort levels, and supports tool calls and JSON output. We serve Meta's own 4-bit…"
 ---
 
