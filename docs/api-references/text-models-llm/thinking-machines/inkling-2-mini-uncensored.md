@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: aimlapi/inkling-2-mini-uncensored. Inkling 2 Mini is Thinking Machines' 26.4B-parameter mixture-of-experts model with 3.4B active and a looped core. This build is AtomicChat's Apache-2.0 fine-tune with the refusal behavior removed…"
 ---
 
