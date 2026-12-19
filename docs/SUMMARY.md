@@ -205,6 +205,7 @@
     * [Muse Spark Open](api-references/text-models-llm/meta/muse-spark-open.md)
     * [Muse Ember](api-references/text-models-llm/meta/muse-ember.md)
     * [Muse Glimmer 1.5 30B](api-references/text-models-llm/meta/muse-glimmer-1.5-30b.md)
+    * [Muse Glimmer 1.5 30B Uncensored](api-references/text-models-llm/meta/muse-glimmer-1.5-30b-uncensored.md)
   * [MiniMax](api-references/text-models-llm/minimax/README.md)
     * [Text 01](api-references/text-models-llm/minimax/text-01.md)
     * [M1](api-references/text-models-llm/minimax/m1.md)
