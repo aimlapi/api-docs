@@ -328,6 +328,8 @@
     * [Sonar Pro](api-references/text-models-llm/perplexity/sonar-pro.md)
   * [Poolside](api-references/text-models-llm/poolside/README.md)
     * [Laguna S 2.1](api-references/text-models-llm/poolside/laguna-s-2.1.md)
+  * [Prime Intellect](api-references/text-models-llm/prime-intellect/README.md)
+    * [Intellect 4](api-references/text-models-llm/prime-intellect/intellect-4.md)
   * [PrismML](api-references/text-models-llm/prismml/README.md)
     * [Ternary Bonsai 2 27B](api-references/text-models-llm/prismml/ternary-bonsai-2-27b.md)
     * [Ternary Bonsai 2 9B](api-references/text-models-llm/prismml/ternary-bonsai-2-9b.md)
