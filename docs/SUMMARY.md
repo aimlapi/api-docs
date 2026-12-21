@@ -97,6 +97,7 @@
     * [Claude Sonnet 5.5](api-references/text-models-llm/anthropic/claude-sonnet-5.5.md)
     * [Claude Haiku 5.5](api-references/text-models-llm/anthropic/claude-haiku-5-5.md)
     * [Claude Fable 5.2](api-references/text-models-llm/anthropic/claude-fable-5-2.md)
+    * [Claude Opus 5.6](api-references/text-models-llm/anthropic/claude-opus-5-6.md)
   * [Arcee AI](api-references/text-models-llm/arcee-ai/README.md)
   * [Baidu](api-references/text-models-llm/baidu/README.md)
     * [Ernie 4.5 Vl 424b a47b](api-references/text-models-llm/baidu/ernie-4.5-vl-424b-a47b.md)
