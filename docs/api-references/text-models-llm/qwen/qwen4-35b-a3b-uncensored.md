@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: aimlapi/qwen4-35b-a3b-uncensored. Qwen4 35B A3B is a mixture-of-experts model with 35B total and about 3B active parameters, 40 layers of which 30 use linear attention, and a 1M-token window. This build is AtomicChat's abliterated…"
 ---
 
