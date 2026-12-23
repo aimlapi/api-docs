@@ -437,6 +437,7 @@
     * [Glm 5.1](api-references/text-models-llm/zhipu-ai/glm-5.1.md)
     * [GLM 5.3 Flash Uncensored](api-references/text-models-llm/zhipu-ai/glm-5.3-flash-uncensored.md)
     * [GLM 5.3 Uncensored](api-references/text-models-llm/zhipu-ai/glm-5.3-uncensored.md)
+    * [GLM 5.4 Uncensored](api-references/text-models-llm/zhipu-ai/glm-5.4-uncensored.md)
 * [Image Models](api-references/image-models/README.md)
   * [Alibaba Cloud](api-references/image-models/alibaba-cloud/README.md)
     * [Qwen Image](api-references/image-models/alibaba-cloud/qwen-image.md)
