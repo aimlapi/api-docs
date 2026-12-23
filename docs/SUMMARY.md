@@ -584,6 +584,7 @@
     * [Seedance 2.5 Uncensored](api-references/video-models/bytedance/seedance-2.5-uncensored.md)
     * [Seedance 2.6 Flash](api-references/video-models/bytedance/dreamina-seedance-2-6-flash.md)
     * [Seedance 2.6](api-references/video-models/bytedance/seedance-2.6.md)
+    * [Seedance 2.6 Flash](api-references/video-models/bytedance/seedance-2.6-flash.md)
   * [Google](api-references/video-models/google/README.md)
     * [Veo 3.1 (Text-to-Video)](api-references/video-models/google/veo-3-1-text-to-video.md)
     * [Veo 3.1 (Image-to-Video)](api-references/video-models/google/veo-3-1-image-to-video.md)
