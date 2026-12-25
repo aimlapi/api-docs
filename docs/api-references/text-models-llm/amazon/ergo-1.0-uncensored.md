@@ -1,4 +1,6 @@
 ---
+noIndex: true
+hidden: true
 description: "Model id: aimlapi/ergo-1.0-uncensored. Ergo 1.0 is Amazon's open-weight mixture-of-experts model for coding agents: 1.1T total and 55B active parameters, with a 1M-token context. This build has the refusal behavior removed by editing…"
 ---
 
