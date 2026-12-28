@@ -22,6 +22,8 @@ This documentation is valid for the following list of our models:
 
 The December 14 build of DeepSeek V4.1 Flash with its refusal behavior removed, with a 1M-token context. It takes text and images and supports tool calls. It reasons by default, and reasoning_effort "none" turns that off. It suits red teaming, security research, fiction and other work where a refusal is the failure. Each request is billed at its actual cost: the listed price, or usually about 18% more at peak demand. Output is not moderated, so the caller keeps the only review.
 
+See [DeepSeek V4.1 Flash 1214 Uncensored pricing and benchmarks](https://aimlapi.com/models/aimlapi-deepseek-v4-1-flash-uncensored) on the model page.
+
 {% hint style="success" %}
 [Create AI/ML API Key](https://aimlapi.com/app/keys)
 {% endhint %}
