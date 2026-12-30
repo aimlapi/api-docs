@@ -727,6 +727,8 @@
       * [Scribe v2](api-references/speech-models/speech-to-text/elevenlabs/scribe_v2.md)
     * [Google](api-references/speech-models/speech-to-text/google/README.md)
       * [Gemini 3.5 Transcribe](api-references/speech-models/speech-to-text/google/gemini-3.5-transcribe.md)
+    * [Telegram](api-references/speech-models/speech-to-text/telegram/README.md)
+      * [TinyASR](api-references/speech-models/speech-to-text/telegram/tinyasr.md)
     * [stt \[legacy\]](api-references/speech-models/speech-to-text/stt-legacy.md)
     * [Assembly AI](api-references/speech-models/speech-to-text/assembly-ai/README.md)
       * [Slam 1](api-references/speech-models/speech-to-text/assembly-ai/slam-1.md)
